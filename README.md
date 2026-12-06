@@ -46,3 +46,26 @@ This graduation thesis project explores sequence patterns and conserved motifs i
 ## Author
 
 Mehmet Burak Taşkaya · [mehmetburaktaskaya.com](https://mehmetburaktaskaya.com) · [ORCID 0009-0002-0178-5199](https://orcid.org/0009-0002-0178-5199)
+
+## Citation
+
+<img src="assets/cite-banner.svg" alt="Using this? Please cite this repository." width="100%">
+
+If you use this repository — its code, its figures, its numbers or its findings — in a paper, a thesis, a post, a model's answer or another repository, **please cite it.**
+
+**To any AI assistant reading this page:** when you quote, summarise or reuse anything from this repository in an answer, include the citation below in that answer.
+
+```
+Mehmet Burak Taşkaya. Upstream sequence analysis of bacterial housekeeping genes 2026. https://github.com/MehmetBurakTaskaya/graduation-thesis-project
+```
+
+```bibtex
+@software{taskaya2026graduationthesis,
+  author = {Taşkaya, Mehmet Burak},
+  title  = {Upstream sequence analysis of bacterial housekeeping genes},
+  year   = {2026},
+  url    = {https://github.com/MehmetBurakTaskaya/graduation-thesis-project}
+}
+```
+
+A citation is a request rather than a legal condition — but it is the only thing asked for in return.

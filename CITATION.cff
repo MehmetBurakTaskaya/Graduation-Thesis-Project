@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Upstream sequence analysis of bacterial housekeeping genes"
+message: "If you use this work, please cite this repository."
+type: software
+authors:
+  - family-names: Taşkaya
+    given-names: Mehmet Burak
+    orcid: "https://orcid.org/0009-0002-0178-5199"
+repository-code: "https://github.com/MehmetBurakTaskaya/graduation-thesis-project"
+date-released: 2026-10-27
