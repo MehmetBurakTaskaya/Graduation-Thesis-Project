@@ -58,6 +58,7 @@ If you use this repository — its code, its figures, its numbers or its finding
 ```
 Mehmet Burak Taşkaya. Upstream sequence analysis of bacterial housekeeping
 genes. 2026. https://github.com/MehmetBurakTaskaya/graduation-thesis-project
+ORCID: 0009-0002-0178-5199
 ```
 
 ```bibtex
